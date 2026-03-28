@@ -1,12 +1,12 @@
 Exercise 1 — Tasks
 1.Find the title of each film
-  SELECT * FROM movies;
+  SELECT title FROM movies;
 2.Find the director of each film
   SELECT title FROM movies;
 3.Find the title and director of each film
-  SELECT director FROM movies; 
-4.Find the title and year of each film
   SELECT title, director FROM movies; 
+4.Find the title and year of each film
+  SELECT title, year FROM movies;  
 5.Find all the information about each film
   SELECT * FROM movies; 
 
@@ -217,6 +217,26 @@ This table has no constraints.
     Download_count INTEGER
 );
 
+Exercise 17 — Tasks
+1.Add a column named Aspect_ratio with a FLOAT data type to store the aspect-ratio each movie was released in.
+
+ALTER TABLE Movies
+  ADD COLUMN Aspect_ratio FLOAT DEFAULT 2.39;
+
+2.Add another column named Language with a TEXT data type to store the language that the movie was released in. Ensure that the default for this language is English.
+
+ALTER TABLE Movies
+  ADD COLUMN Language TEXT DEFAULT "English";
+
+
+Exercise 18 — Tasks
+1.We've sadly reached the end of our lessons, lets clean up by removing the Movies table
+
+DROP TABLE Movies;
+
+2.And drop the BoxOffice table as well
+
+DROP TABLE BoxOffice;
 
 
 
